@@ -1,0 +1,9 @@
+[32m2026-03-01 12:22:11 -0500[0m - dagster - [34mDEBUG[0m - __ASSET_JOB - 516898fb-1758-44b2-aaab-04dde1aadca2 - 77639 - LOGS_CAPTURED - Started capturing logs in process (pid: 77639).
+[32m2026-03-01 12:22:11 -0500[0m - dagster - [34mDEBUG[0m - __ASSET_JOB - 516898fb-1758-44b2-aaab-04dde1aadca2 - 77639 - chocolate_raw_data - STEP_START - Started execution of step "chocolate_raw_data".
+[32m2026-03-01 12:22:11 -0500[0m - dagster - [34mINFO[0m - __ASSET_JOB - 516898fb-1758-44b2-aaab-04dde1aadca2 - chocolate_raw_data - Generating raw data for Chocolate...
+[32m2026-03-01 12:22:11 -0500[0m - dagster - [34mINFO[0m - __ASSET_JOB - 516898fb-1758-44b2-aaab-04dde1aadca2 - chocolate_raw_data - Generated 500 batch records
+[32m2026-03-01 12:22:11 -0500[0m - dagster - [34mDEBUG[0m - __ASSET_JOB - 516898fb-1758-44b2-aaab-04dde1aadca2 - 77639 - chocolate_raw_data - STEP_OUTPUT - Yielded output "result" of type "DataFrame". (Type check passed).
+[32m2026-03-01 12:22:11 -0500[0m - dagster - [34mDEBUG[0m - __ASSET_JOB - 516898fb-1758-44b2-aaab-04dde1aadca2 - chocolate_raw_data - Writing file at: /Users/olemar/Documents/code/ChocolateFactory/.tmp_dagster_home_rayyghxa/storage/chocolate_raw_data using PickledObjectFilesystemIOManager...
+[32m2026-03-01 12:22:11 -0500[0m - dagster - [34mDEBUG[0m - __ASSET_JOB - 516898fb-1758-44b2-aaab-04dde1aadca2 - 77639 - chocolate_raw_data - ASSET_MATERIALIZATION - Materialized value chocolate_raw_data.
+[32m2026-03-01 12:22:11 -0500[0m - dagster - [34mDEBUG[0m - __ASSET_JOB - 516898fb-1758-44b2-aaab-04dde1aadca2 - 77639 - chocolate_raw_data - HANDLED_OUTPUT - Handled output "result" using IO manager "io_manager"
+[32m2026-03-01 12:22:11 -0500[0m - dagster - [34mDEBUG[0m - __ASSET_JOB - 516898fb-1758-44b2-aaab-04dde1aadca2 - 77639 - chocolate_raw_data - STEP_SUCCESS - Finished execution of step "chocolate_raw_data" in 274ms.
