@@ -40,21 +40,24 @@ dev = [
 
 [tool.setuptools.packages.find]
 where = ["."]
-include = ["candy_factory*"]
+include = ["candy_factory*", "standard_pipeline*"]
 
 [tool.dagster]
 module_name = "candy_factory"
 
+# To run standard_pipeline instead, use:
+# dagster dev -m standard_pipeline
+
 [tool.ruff]
 line-length = 100
-target-version = "py310"
+target-version = "py312"
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "N", "W", "UP"]
 ignore = ["E501"]
 
 [tool.mypy]
-python_version = "3.10"
+python_version = "3.12"
 warn_return_any = true
 warn_unused_configs = true
 ignore_missing_imports = true

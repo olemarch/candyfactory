@@ -1,1 +1,2 @@
 candy_factory
+standard_pipeline
